@@ -105,7 +105,7 @@
         Rồi ngọn lửa ấy trở lại theo cách bất ngờ nhất — từ <b>ánh mắt rực cháy của các bạn sinh viên</b> và tinh thần teamwork <b>24 giờ liên tục không ngừng nghỉ</b> tại <b>HACKATHON 2026 – Cuộc thi Học thuật Hackathon HCM-UTE Mở rộng 2026</b>.
       </p>
       <p>
-        Cùng đồng đội dựng <b>ScamShield</b> giữa mùi cà phê, mì ly và tiếng cười xuyên đêm, tụi mình mang về <b>🥈 Top 2 chung cuộc</b>. Lúc đó mình nhận ra: không cần cưỡng cầu phải là nhất — cứ <b>vui vẻ, tích cực, tò mò như thuở đầu và cháy hết mình cùng đồng đội</b> là đủ đẹp rồi! ✨
+        Cùng đồng đội <b>Unlimited Token</b> dựng <b>ScamShield</b> giữa mùi cà phê, mì ly và tiếng cười xuyên đêm, tụi mình mang về <b>🥈 Top 2 (Giải Nhì) chung cuộc</b>. Lúc đó mình nhận ra: không cần cưỡng cầu phải là nhất — cứ <b>vui vẻ, tích cực, tò mò như thuở đầu và cháy hết mình cùng đồng đội</b> là đủ đẹp rồi! ✨
       </p>
       <p>
         <img src="https://img.shields.io/badge/%F0%9F%A5%88_Top_2_(Gi%E1%BA%A3i_Nh%C3%AC)-Hackathon_HCM--UTE_M%E1%BB%9F_R%E1%BB%99ng_2026-FB7185?style=flat-square" />
@@ -117,43 +117,49 @@
 </table>
 
 <details>
-  <summary><b>🏅 Bấm để mở Hộp Kỷ Niệm &amp; Ảnh Minh Chứng Giải Thưởng (8 cột mốc) ✨</b></summary>
+  <summary><b>🏅 Bấm để mở Hộp Kỷ Niệm &amp; Ảnh Minh Chứng Giải Thưởng (9 cột mốc) ✨</b></summary>
   <br/>
   <table align="center">
     <tr>
-      <td align="center" width="25%">
-        <img src="https://raw.githubusercontent.com/KaNguyen3005/KaNguyen3005.github.io/main/assets/awards/icpc_champion_2024.png" width="190" alt="ICPC Champion 2024"/><br/>
-        <sub><b>🥇 Quán quân ICPC '24</b></sub>
+      <td align="center" width="33%">
+        <img src="./assets/awards/ute_hackathon_2026.jpg" width="250" alt="Giải Nhì Hackathon HCM-UTE Mở rộng 2026 - Team Unlimited Token"/><br/>
+        <sub><b>🥈 Top 2 Hackathon HCM-UTE '26</b><br/><i>Team Unlimited Token · ScamShield</i></sub>
       </td>
-      <td align="center" width="25%">
-        <img src="https://raw.githubusercontent.com/KaNguyen3005/KaNguyen3005.github.io/main/assets/awards/icpc_runnerup_2025.png" width="190" alt="ICPC Runner-up 2025"/><br/>
-        <sub><b>🥈 Á quân ICPC '25</b></sub>
+      <td align="center" width="33%">
+        <img src="https://raw.githubusercontent.com/KaNguyen3005/KaNguyen3005.github.io/main/assets/awards/icpc_champion_2024.png" width="250" alt="ICPC Champion 2024"/><br/>
+        <sub><b>🥇 Quán quân ICPC PTITHCM '24</b><br/><i>Giải Nhất cấp Học viện</i></sub>
       </td>
-      <td align="center" width="25%">
-        <img src="https://raw.githubusercontent.com/KaNguyen3005/KaNguyen3005.github.io/main/assets/awards/icpc_national_2025.png" width="190" alt="ICPC National 2025"/><br/>
-        <sub><b>🇻🇳 ICPC National '25</b></sub>
-      </td>
-      <td align="center" width="25%">
-        <img src="https://raw.githubusercontent.com/KaNguyen3005/KaNguyen3005.github.io/main/assets/awards/scholarship_ptit.png" width="190" alt="Học bổng 100%"/><br/>
-        <sub><b>🎓 Học bổng 100%</b></sub>
+      <td align="center" width="33%">
+        <img src="https://raw.githubusercontent.com/KaNguyen3005/KaNguyen3005.github.io/main/assets/awards/icpc_runnerup_2025.png" width="250" alt="ICPC Runner-up 2025"/><br/>
+        <sub><b>🥈 Á quân ICPC PTITHCM '25</b><br/><i>Đội Sánh Vai Cùng Năm Châu</i></sub>
       </td>
     </tr>
     <tr>
-      <td align="center" width="25%">
-        <img src="https://raw.githubusercontent.com/KaNguyen3005/KaNguyen3005.github.io/main/assets/awards/utc_code4future.png" width="190" alt="UTC Code4Future"/><br/>
-        <sub><b>🥈 UTC Code4Future '24</b></sub>
+      <td align="center" width="33%">
+        <img src="https://raw.githubusercontent.com/KaNguyen3005/KaNguyen3005.github.io/main/assets/awards/icpc_national_2025.png" width="250" alt="ICPC National 2025"/><br/>
+        <sub><b>🇻🇳 ICPC Vietnam National '25</b><br/><i>Chung kết Quốc gia</i></sub>
       </td>
-      <td align="center" width="25%">
-        <img src="https://raw.githubusercontent.com/KaNguyen3005/KaNguyen3005.github.io/main/assets/awards/kada_korea.png" width="190" alt="KADA Korea"/><br/>
-        <sub><b>🥉 KADA Korea (Due Bro)</b></sub>
+      <td align="center" width="33%">
+        <img src="https://raw.githubusercontent.com/KaNguyen3005/KaNguyen3005.github.io/main/assets/awards/scholarship_ptit.png" width="250" alt="Học bổng 100%"/><br/>
+        <sub><b>🎓 Học bổng Xuất sắc 100%</b><br/><i>Liên tục các kỳ (2023–Nay)</i></sub>
       </td>
-      <td align="center" width="25%">
-        <img src="https://raw.githubusercontent.com/KaNguyen3005/KaNguyen3005.github.io/main/assets/awards/vovinam_2024.png" width="190" alt="Vovinam 2024"/><br/>
-        <sub><b>🥋 Vovinam PTIT '24</b></sub>
+      <td align="center" width="33%">
+        <img src="./assets/awards/utc_code4future.jpg" width="250" alt="Giải Nhì UTC Code4Future"/><br/>
+        <sub><b>🥈 Giải Nhì UTC Code4Future</b><br/><i>ĐH GTVT Phân hiệu TP.HCM</i></sub>
       </td>
-      <td align="center" width="25%">
-        <img src="https://raw.githubusercontent.com/KaNguyen3005/KaNguyen3005.github.io/main/assets/awards/codeforces_specialist.png" width="190" alt="Codeforces Specialist"/><br/>
-        <sub><b>⚡ Codeforces Specialist</b></sub>
+    </tr>
+    <tr>
+      <td align="center" width="33%">
+        <img src="./assets/awards/kada_korea.jpg" width="250" alt="Khóa KADA Program Korea"/><br/>
+        <sub><b>🥉 KADA Program Korea (Due Bro)</b><br/><i>Chương trình khởi nghiệp Hàn Quốc</i></sub>
+      </td>
+      <td align="center" width="33%">
+        <img src="https://raw.githubusercontent.com/KaNguyen3005/KaNguyen3005.github.io/main/assets/awards/vovinam_2024.png" width="250" alt="Vovinam 2024"/><br/>
+        <sub><b>🥋 Vovinam Việt Võ Đạo '24</b><br/><i>Huy chương &amp; Giấy khen PTIT</i></sub>
+      </td>
+      <td align="center" width="33%">
+        <img src="./assets/awards/codeforces_specialist.jpg" width="250" alt="Codeforces Specialist morex3"/><br/>
+        <sub><b>⚡ Codeforces Specialist (@morex3)</b><br/><i>Rating 1485 · Max 1520</i></sub>
       </td>
     </tr>
   </table>
