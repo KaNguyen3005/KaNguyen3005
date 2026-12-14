@@ -174,11 +174,11 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🛡️ <a href="https://github.com/KaNguyen3005/hackathon">ScamShield — Top 2 Hackathon HCM-UTE 2026</a></h3>
+      <h3>🛡️ <a href="https://github.com/qu2nishere/hackathon/tree/develop">ScamShield — Top 2 Hackathon HCM-UTE 2026</a></h3>
       <p><b>24h Non-stop Build · Anti-Scam AI:</b> Chrome Extension + FastAPI + NLP tiếng Việt (<b>viSoBERT ONNX Ensemble</b>, OCR/QR, URL Checker) cảnh báo lừa đảo thời gian thực trên Zalo, Messenger, Instagram &amp; Discord.</p>
       <p>
-        <a href="https://github.com/KaNguyen3005/hackathon"><img src="https://img.shields.io/badge/My_Fork-ScamShield-FB7185?style=flat-square&logo=github" alt="My Fork" /></a>
-        <a href="https://github.com/qu2nishere/hackathon/tree/develop"><img src="https://img.shields.io/badge/Team_Codebase-develop-6366F1?style=flat-square&logo=git" alt="Team Repo" /></a>
+        <a href="https://github.com/qu2nishere/hackathon/tree/develop"><img src="https://img.shields.io/badge/Codebase-ScamShield_(develop)-FB7185?style=flat-square&logo=github" alt="ScamShield Codebase" /></a>
+        <a href="https://github.com/qu2nishere/hackathon/commits/develop/?author=KaNguyen3005"><img src="https://img.shields.io/badge/My_Commits-ML_%26_NLP-6366F1?style=flat-square&logo=git" alt="My Contributions" /></a>
       </p>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
