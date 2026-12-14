@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 132" width="900" height="132" role="img" aria-label="Stay curious, stay chill">
+  <defs>
+    <linearGradient id="fbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#19172e"/>
+      <stop offset="50%" stop-color="#251d47"/>
+      <stop offset="100%" stop-color="#1d2b45"/>
+    </linearGradient>
+    <linearGradient id="fw1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#f472b6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0.28"/>
+    </linearGradient>
+    <clipPath id="fc">
+      <rect width="900" height="132" rx="18"/>
+    </clipPath>
+    <style>
+      .w { animation: mv 8s ease-in-out infinite alternate; }
+      .s { animation: tw 2.8s ease-in-out infinite; }
+      @keyframes mv { 0% { transform: translateX(0px); } 100% { transform: translateX(-28px); } }
+      @keyframes tw { 0%,100% { opacity: 0.3; } 50% { opacity: 1; } }
+      .q { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif; font-size: 16.5px; font-weight: 700; fill: #fef3c7; }
+      .sub { font-family: 'Segoe UI', -apple-system, Arial, sans-serif; font-size: 13px; fill: #cbd5e1; }
+    </style>
+  </defs>
+  <g clip-path="url(#fc)">
+    <rect width="900" height="132" fill="url(#fbg)"/>
+    <circle class="s" cx="70" cy="30" r="2.2" fill="#fde68a"/>
+    <circle class="s" cx="835" cy="34" r="2.4" fill="#a5f3fc"/>
+    <circle class="s" cx="120" cy="92" r="1.7" fill="#fbcfe8"/>
+    <circle class="s" cx="785" cy="88" r="1.9" fill="#6ee7b7"/>
+    <path class="w" d="M-30 98 Q 130 74 290 98 T 610 96 T 940 96 L 940 142 L -30 142 Z" fill="url(#fw1)"/>
+    <text x="450" y="50" text-anchor="middle" class="q">✨ "Càng cố chấp càng dễ lạc — cứ tò mò ngây ngô, chill một chút, rồi lại cháy hết mình!" ✨</text>
+    <text x="450" y="79" text-anchor="middle" class="sub">Cảm ơn bạn đã ghé thăm góc nhỏ của Ka (@KaNguyen3005) — luôn mở lòng kết nối, học hỏi &amp; cùng nhau build điều hay ho ☕🌱</text>
+  </g>
+  <rect x="1" y="1" width="898" height="130" rx="18" fill="none" stroke="#a78bfa" stroke-opacity="0.32" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 28" width="900" height="28">
+  <defs>
+    <linearGradient id="lineLeft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="55%" stop-color="#a78bfa" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#fb7185" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="lineRight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fb7185" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#fbbf24" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .sp1 { animation: p 2.4s ease-in-out infinite; }
+      .sp2 { animation: p 2.4s ease-in-out 0.6s infinite; }
+      .sp3 { animation: p 2.4s ease-in-out 1.2s infinite; }
+      @keyframes p {
+        0%, 100% { opacity: 0.4; }
+        50% { opacity: 1; }
+      }
+    </style>
+  </defs>
+  <rect x="30" y="13" width="365" height="2" rx="1" fill="url(#lineLeft)"/>
+  <rect x="505" y="13" width="365" height="2" rx="1" fill="url(#lineRight)"/>
+  <path class="sp2" d="M418 8 L419.8 12.2 L424 14 L419.8 15.8 L418 20 L416.2 15.8 L412 14 L416.2 12.2 Z" fill="#a78bfa"/>
+  <path class="sp1" d="M450 4 L452.8 11.2 L460 14 L452.8 16.8 L450 24 L447.2 16.8 L440 14 L447.2 11.2 Z" fill="#fbbf24"/>
+  <path class="sp3" d="M482 8 L483.8 12.2 L488 14 L483.8 15.8 L482 20 L480.2 15.8 L476 14 L480.2 12.2 Z" fill="#fb7185"/>
+</svg>
