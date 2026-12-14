@@ -271,7 +271,6 @@
   </p>
 </div>
 
-<!-- 🐍 Sau khi chạy GitHub Action "Generate Contribution Snake", bỏ comment khối bên dưới để hiện chú rắn ăn ô commit động cực cute!
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KaNguyen3005/KaNguyen3005/output/github-contribution-grid-snake-dark.svg" />
@@ -279,7 +278,6 @@
     <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/KaNguyen3005/KaNguyen3005/output/github-contribution-grid-snake-dark.svg" />
   </picture>
 </div>
--->
 
 <br/>
 
